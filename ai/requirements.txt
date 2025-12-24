@@ -1,0 +1,27 @@
+# Requirements for the Flask backend
+# Pin minimum tested versions; adjust as needed for your environment.
+Flask>=2.2,<3
+Flask-Cors>=3.0.10
+openai>=1.0.0
+# OpenAI Whisper (pip package name: openai-whisper)
+openai-whisper>=20230401
+transformers>=4.30.0
+nltk>=3.8.0
+spacy>=3.6.0
+
+# PyTorch: install with the official PyTorch wheels for your platform.
+# Installing 'torch' via a plain pip resolver may select a build incompatible
+# with your CUDA or OS. Recommended options:
+#  - CPU only (example):
+#    pip install torch --index-url https://download.pytorch.org/whl/cpu
+#  - CUDA 11.8 (example):
+#    pip install torch --index-url https://download.pytorch.org/whl/cu118
+# If you want pip to attempt a default install, uncomment the line below.
+# torch>=2.0.0
+
+# Optional: pin model/feature-specific extras here (e.g., torchaudio, torchvision)
+
+# Usage:
+# 1) Install PyTorch per your platform (see commands above).
+# 2) Then install the rest:
+#    pip install -r ai/requirements.txt
